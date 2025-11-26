@@ -33,9 +33,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		96B2BCBF2ED735460039C357 /* Bank Security */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Bank Security"; sourceTree = BUILT_PRODUCTS_DIR; };
+		96B2BCC02ED735460039C357 /* Coding Challenges */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Coding Challenges"; sourceTree = BUILT_PRODUCTS_DIR; };
 		96C144972ED5E01600C7EE7B /* Account1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account1.swift; sourceTree = "<group>"; };
-		96C1449D2ED5F00500C7EE7B /* Coding Challenges */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; name = "Coding Challenges"; path = "/Users/arjangkhademi/Documents/DEV/02-01-bank-security-arj4ng/build/Debug/Coding Challenges"; sourceTree = "<absolute>"; };
-		CE75F18C2C8B0DAC001AD0A3 /* Bank Security */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; name = "Bank Security"; path = "/Users/arjangkhademi/Documents/DEV/02-01-bank-security-arj4ng/build/Debug/Bank Security"; sourceTree = "<absolute>"; };
 		CE75F18F2C8B0DAC001AD0A3 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -61,6 +61,8 @@
 			isa = PBXGroup;
 			children = (
 				CE75F18E2C8B0DAC001AD0A3 /* Bank Security */,
+				96B2BCBF2ED735460039C357 /* Bank Security */,
+				96B2BCC02ED735460039C357 /* Coding Challenges */,
 			);
 			sourceTree = "<group>";
 		};
@@ -92,7 +94,7 @@
 			packageProductDependencies = (
 			);
 			productName = "Coding Challenges";
-			productReference = 96C1449D2ED5F00500C7EE7B /* Coding Challenges */;
+			productReference = 96B2BCC02ED735460039C357 /* Coding Challenges */;
 			productType = "com.apple.product-type.tool";
 		};
 		CE75F18B2C8B0DAC001AD0A3 /* Bank Security */ = {
@@ -109,7 +111,7 @@
 			);
 			name = "Bank Security";
 			productName = "Bank Security";
-			productReference = CE75F18C2C8B0DAC001AD0A3 /* Bank Security */;
+			productReference = 96B2BCBF2ED735460039C357 /* Bank Security */;
 			productType = "com.apple.product-type.tool";
 		};
 /* End PBXNativeTarget section */
@@ -120,7 +122,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2600;
-				LastUpgradeCheck = 1540;
+				LastUpgradeCheck = 2600;
 				TargetAttributes = {
 					96C1449C2ED5F00500C7EE7B = {
 						CreatedOnToolsVersion = 26.0.1;
@@ -173,6 +175,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -185,6 +188,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -227,6 +231,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -251,6 +256,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -290,6 +296,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -307,6 +314,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 			};
 			name = Release;
@@ -315,6 +323,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
@@ -324,6 +333,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 5.0;
 			};
