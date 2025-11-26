@@ -10,7 +10,7 @@
 import Foundation
 
 
-// MARK: Als Kunde möchte ich meinen Kontostand sehen und Änderungen daran nachvollziehen können
+// 3.1 MARK: Als Kunde möchte ich meinen Kontostand sehen und Änderungen daran nachvollziehen können
 
 print("Aktueller Kontostand: \(accountBalance) €") // Start Kontostand anzeigen
 
@@ -26,10 +26,11 @@ print("Hälfte des Guthabens: \(halfBalance) €") // Ausgabe vom halben Kontost
 let withdrawal = 55 // Kunde will 55€ abheben
 let remainder = withdrawal % 10 // Rest, weil nur 10€ Scheine gehen
 print("Nicht auszahlbarer Restbetrag: \(remainder) €") // Restbetrag ausgeben
+print()
+print()
+print()
 
-
-
-// MARK: Als Bank möchte ich Beträge in unterschiedliche Datentypen umwandeln können
+// 3.2 MARK: Als Bank möchte ich Beträge in unterschiedliche Datentypen umwandeln können
 
 let amountInt: Int = 500 // Grundbetrag als Int
 
@@ -38,10 +39,11 @@ let amountDouble: Double = Double(amountInt) // in Double umwandeln
 let balanceInCents: Int = Int(accountBalance * 100) // Euro -> Cent
 
 let accountNumberString: String = String(accountNumber) // Kontonummer als String
+print()
+print()
+print()
 
-
-
-// MARK: Als Bank möchte ich die Daten des Kunden gruppieren können
+// 3.3 MARK: Als Bank möchte ich die Daten des Kunden gruppieren können
 
 var customerAccount = (accountNumber, accountBalance, userName) // (KontoNr, Kontostand, Name)
 
@@ -57,9 +59,11 @@ customerAccount.1 = 999.99 // neuen Kontostand setzen
 print(customerAccount.0) // Kontonummer
 print(customerAccount.1) // neuer Kontostand
 print(customerAccount.2) // Kontoinhaber
+print()
+print()
+print()
 
-
-// MARK: Als Bank möchte ich den Kontostand des Kunden ändern können (Gebühren & Zinsen)
+// 3.4 MARK: Als Bank möchte ich den Kontostand des Kunden ändern können (Gebühren & Zinsen)
 
 accountBalance -= 5 // 5€ Kontoführungsgebühr abziehen
 print("Kontostand nach Gebühr: \(accountBalance) €")
@@ -70,10 +74,11 @@ let interestAmount = accountBalance * interestRate // Zinsen berechnen
 
 accountBalance += interestAmount // Zinsen aufs Konto addieren
 print("Kontostand nach Zinsen: \(accountBalance) €")
+print()
+print()
+print()
 
-
-
-// MARK: Als Kunde möchte ich sehen können, wie viel Prozent des Kreditrahmens genutzt wurden
+// 3.5 MARK: Als Kunde möchte ich sehen können, wie viel Prozent des Kreditrahmens genutzt wurden
 
 let creditLimit: Int = 1000 // Kreditlimit
 let usedAmount: Double = 123.45 // aktuell belasteter Betrag
@@ -82,16 +87,3 @@ let usagePercentage = (usedAmount / Double(creditLimit)) * 100 // Berechnung in 
 
 print("Kreditrahmen genutzt: \(String(format: "%.2f", usagePercentage)) %")
 
-
-
-// MARK: Als Kunde möchte ich sehen können, wie viel Prozent des Kreditrahmens genutzt wurden
-
-// Eingabe vom Benutzer: neuer belasteter Betrag
-print("Bitte gib den aktuell belasteten Betrag ein:")
-
-let userInput = readLine()!              // Text aus der Konsole einlesen
-let userUsedAmount = Double(userInput)!  // String -> Double umwandeln
-
-let userUsagePercentage = (userUsedAmount / Double(creditLimit)) * 100
-
-print("Kreditrahmen genutzt: \(String(format: "%.2f", userUsagePercentage)) %")
