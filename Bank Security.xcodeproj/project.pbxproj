@@ -34,14 +34,10 @@
 
 /* Begin PBXFileReference section */
 		96C144972ED5E01600C7EE7B /* Account1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account1.swift; sourceTree = "<group>"; };
-		96C1449D2ED5F00500C7EE7B /* Coding Challenges */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Coding Challenges"; sourceTree = BUILT_PRODUCTS_DIR; };
-		CE75F18C2C8B0DAC001AD0A3 /* Bank Security */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Bank Security"; sourceTree = BUILT_PRODUCTS_DIR; };
+		96C1449D2ED5F00500C7EE7B /* Coding Challenges */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; name = "Coding Challenges"; path = "/Users/arjangkhademi/Documents/DEV/02-01-bank-security-arj4ng/build/Debug/Coding Challenges"; sourceTree = "<absolute>"; };
+		CE75F18C2C8B0DAC001AD0A3 /* Bank Security */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; name = "Bank Security"; path = "/Users/arjangkhademi/Documents/DEV/02-01-bank-security-arj4ng/build/Debug/Bank Security"; sourceTree = "<absolute>"; };
 		CE75F18F2C8B0DAC001AD0A3 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		96C1449E2ED5F00500C7EE7B /* Coding Challenges */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "Coding Challenges"; sourceTree = "<group>"; };
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		96C1449A2ED5F00500C7EE7B /* Frameworks */ = {
@@ -65,18 +61,7 @@
 			isa = PBXGroup;
 			children = (
 				CE75F18E2C8B0DAC001AD0A3 /* Bank Security */,
-				96C1449E2ED5F00500C7EE7B /* Coding Challenges */,
-				CE75F18D2C8B0DAC001AD0A3 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		CE75F18D2C8B0DAC001AD0A3 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				CE75F18C2C8B0DAC001AD0A3 /* Bank Security */,
-				96C1449D2ED5F00500C7EE7B /* Coding Challenges */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 		CE75F18E2C8B0DAC001AD0A3 /* Bank Security */ = {
@@ -102,9 +87,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				96C1449E2ED5F00500C7EE7B /* Coding Challenges */,
 			);
 			name = "Coding Challenges";
 			packageProductDependencies = (
@@ -157,7 +139,7 @@
 				Base,
 			);
 			mainGroup = CE75F1832C8B0DAC001AD0A3;
-			productRefGroup = CE75F18D2C8B0DAC001AD0A3 /* Products */;
+			productRefGroup = CE75F1832C8B0DAC001AD0A3;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
