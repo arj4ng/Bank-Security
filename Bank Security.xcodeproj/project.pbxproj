@@ -12,15 +12,6 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		96C1449B2ED5F00500C7EE7B /* CopyFiles */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = /usr/share/man/man1/;
-			dstSubfolderSpec = 0;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 1;
-		};
 		CE75F18A2C8B0DAC001AD0A3 /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -34,19 +25,11 @@
 
 /* Begin PBXFileReference section */
 		96B2BCBF2ED735460039C357 /* Bank Security */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Bank Security"; sourceTree = BUILT_PRODUCTS_DIR; };
-		96B2BCC02ED735460039C357 /* Coding Challenges */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Coding Challenges"; sourceTree = BUILT_PRODUCTS_DIR; };
 		96C144972ED5E01600C7EE7B /* Account1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Account1.swift; sourceTree = "<group>"; };
 		CE75F18F2C8B0DAC001AD0A3 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		96C1449A2ED5F00500C7EE7B /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		CE75F1892C8B0DAC001AD0A3 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -62,7 +45,6 @@
 			children = (
 				CE75F18E2C8B0DAC001AD0A3 /* Bank Security */,
 				96B2BCBF2ED735460039C357 /* Bank Security */,
-				96B2BCC02ED735460039C357 /* Coding Challenges */,
 			);
 			sourceTree = "<group>";
 		};
@@ -78,25 +60,6 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		96C1449C2ED5F00500C7EE7B /* Coding Challenges */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 96C144A12ED5F00500C7EE7B /* Build configuration list for PBXNativeTarget "Coding Challenges" */;
-			buildPhases = (
-				96C144992ED5F00500C7EE7B /* Sources */,
-				96C1449A2ED5F00500C7EE7B /* Frameworks */,
-				96C1449B2ED5F00500C7EE7B /* CopyFiles */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = "Coding Challenges";
-			packageProductDependencies = (
-			);
-			productName = "Coding Challenges";
-			productReference = 96B2BCC02ED735460039C357 /* Coding Challenges */;
-			productType = "com.apple.product-type.tool";
-		};
 		CE75F18B2C8B0DAC001AD0A3 /* Bank Security */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = CE75F1932C8B0DAC001AD0A3 /* Build configuration list for PBXNativeTarget "Bank Security" */;
@@ -124,9 +87,6 @@
 				LastSwiftUpdateCheck = 2600;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
-					96C1449C2ED5F00500C7EE7B = {
-						CreatedOnToolsVersion = 26.0.1;
-					};
 					CE75F18B2C8B0DAC001AD0A3 = {
 						CreatedOnToolsVersion = 15.4;
 					};
@@ -146,19 +106,11 @@
 			projectRoot = "";
 			targets = (
 				CE75F18B2C8B0DAC001AD0A3 /* Bank Security */,
-				96C1449C2ED5F00500C7EE7B /* Coding Challenges */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXSourcesBuildPhase section */
-		96C144992ED5F00500C7EE7B /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		CE75F1882C8B0DAC001AD0A3 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -171,32 +123,6 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		96C144A22ED5F00500C7EE7B /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEAD_CODE_STRIPPING = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Debug;
-		};
-		96C144A32ED5F00500C7EE7B /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEAD_CODE_STRIPPING = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.0;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-			};
-			name = Release;
-		};
 		CE75F1912C8B0DAC001AD0A3 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -342,15 +268,6 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		96C144A12ED5F00500C7EE7B /* Build configuration list for PBXNativeTarget "Coding Challenges" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				96C144A22ED5F00500C7EE7B /* Debug */,
-				96C144A32ED5F00500C7EE7B /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		CE75F1872C8B0DAC001AD0A3 /* Build configuration list for PBXProject "Bank Security" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
