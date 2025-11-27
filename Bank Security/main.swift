@@ -16,9 +16,9 @@
 
 import Foundation
 
-// MARK: ╔═══════════[ Bank Security ]═══════════╗
-// MARK: ║              main.swift               ║
-// MARK: ╚═══════════════════════════════════════╝
+// MARK: ╔════════[ Bank Security v0.1 ]════════╗
+// MARK: ║              main.swift              ║
+// MARK: ╚══════════════════════════════════════╝
 
 // MARK: ╔═════════════════════════════════════════════════════════════════════════════════════════════╗
 // MARK: ║ 3.1 Als Kunde möchte ich meinen Kontostand sehen und Änderungen daran nachvollziehen können ║
@@ -167,10 +167,10 @@ print()
 // MARK: ╚═══════════════════════════════════════════════════════════════╝
 
 // 1. prüfen, ob der entschlüsselte Text leer ist
-let isEmpty = decryptedTransfer.isEmpty // true / false
+let isEmpty = decryptedTransfer.isEmpty           // true / false
 
 // 2. prüfen, wie viele Zeichen der Text hat
-let characterCount = decryptedTransfer.count // Anzahl der Zeichen
+let characterCount = decryptedTransfer.count     // Anzahl der Zeichen
 
 // 3. wichtige Schlüsselwörter prüfen (stichprobenartig)
 let containsName = decryptedTransfer.contains("Name")
