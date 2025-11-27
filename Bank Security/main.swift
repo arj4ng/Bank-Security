@@ -123,3 +123,123 @@ let shortTermAmount = accountBalance * shortTermRate
 print("Langfristiges Sparen: \(String(format: "%.2f", longTermAmount)) €")
 print("Mittelfristige Ausgaben: \(String(format: "%.2f", midTermAmount)) €")
 print("Kurzfristige Ausgaben: \(String(format: "%.2f", shortTermAmount)) €")
+
+
+
+// MARK: ╔═══════════════════════════════════════════╗
+// MARK: ║ 4.2 Ausgabe der verschlüsselten Nachricht ║
+// MARK: ╚═══════════════════════════════════════════╝
+
+print("🔐 VERSCHLÜSSELTE ÜBERWEISUNG:")
+print(encryptedTransfer)
+print()
+
+
+
+// MARK: ╔════════════════════════════════════════════════════════════╗
+// MARK: ║ 4.3 Als Bank möchte ich die Nachricht entschlüsseln können ║
+// MARK: ╚════════════════════════════════════════════════════════════╝
+
+// verschlüsselte Nachricht aus der Konsole kopiert (hier direkt aus encryptedTransfer)
+let encryptedCopy = encryptedTransfer
+
+// Rückwärts ersetzen – Emoji wieder zu Buchstaben machen
+// Hinweis: Reihenfolge ist wichtig, sonst überschneidet sich etwas
+let decryptedTransfer = encryptedCopy
+    .replacing("🕵️", with: "a")
+    .replacing("👻", with: "e")
+    .replacing("🤖", with: "i")
+    .replacing("🐫", with: "o")
+    .replacing("🎯", with: "u")
+    .replacing("🧩", with: "A")
+    .replacing("✨", with: "E")
+    .replacing("🔥", with: "I")
+    .replacing("🌑", with: "O")
+    .replacing("💫", with: "U")
+
+print("🔓 ENTSCHLÜSSELT:")
+print(decryptedTransfer)
+print()
+
+
+// MARK: ╔═══════════════════════════════════════════════════════════════╗
+// MARK: ║ 4.4 Als Bank möchte ich prüfen, ob die Überweisung gültig ist ║
+// MARK: ╚═══════════════════════════════════════════════════════════════╝
+
+// 1. prüfen, ob der entschlüsselte Text leer ist
+let isEmpty = decryptedTransfer.isEmpty // true / false
+
+// 2. prüfen, wie viele Zeichen der Text hat
+let characterCount = decryptedTransfer.count // Anzahl der Zeichen
+
+// 3. wichtige Schlüsselwörter prüfen (stichprobenartig)
+let containsName = decryptedTransfer.contains("Name")
+let containsBank = decryptedTransfer.contains("Bank")
+let containsIBAN = decryptedTransfer.contains("IBAN")
+let containsAmount = decryptedTransfer.contains("Betrag")
+
+print("📊 GÜLTIGKEITS-PRÜFUNG DER ÜBERWEISUNG\n")
+
+print("➤ Ist die Nachricht leer?: \(isEmpty ? "JA ❌" : "NEIN ✅")")
+print("➤ Anzahl der Zeichen: \(characterCount) (muss < 400 sein)")
+
+print("➤ Enthält 'Name'?: \(containsName ? "JA ✅" : "NEIN ❌")")
+print("➤ Enthält 'Bank'?: \(containsBank ? "JA ✅" : "NEIN ❌")")
+print("➤ Enthält 'IBAN'?: \(containsIBAN ? "JA ✅" : "NEIN ❌")")
+print("➤ Enthält 'Betrag'?: \(containsAmount ? "JA ✅" : "NEIN ❌")")
+print()
+
+
+// MARK: ╔═════════════════════════════════════════════════════════════════╗
+// MARK: ║ 4.5 Als Bank möchte ich nur einen Teil der Transaktion ausgeben ║
+// MARK: ╚═════════════════════════════════════════════════════════════════╝
+
+// ersten 10 Zeichen aus dem entschlüsselten Text
+let firstTen = decryptedTransfer.prefix(10)
+
+// letzten 10 Zeichen aus dem entschlüsselten Text
+let lastTen = decryptedTransfer.suffix(10)
+
+print("📌 ERWEITERTE STRING-VERARBEITUNG\n")
+print("> Erste 10 Zeichen: \(firstTen)")
+print("> Letzte 10 Zeichen: \(lastTen)")
+print()
+
+
+// MARK: ╔══════════════════════════════════════════════════════╗
+// MARK: ║ 4.6 Ich möchte Nachrichten als Morsecode verschicken ║
+// MARK: ╚══════════════════════════════════════════════════════╝
+
+// Morsecode-Tabelle (internationaler Standard)
+let morse: [Character: String] = [
+    "A": ".-",    "B": "-...",  "C": "-.-.",  "D": "-..",
+    "E": ".",     "F": "..-.",  "G": "--.",   "H": "....",
+    "I": "..",    "J": ".---",  "K": "-.-",   "L": ".-..",
+    "M": "--",    "N": "-.",    "O": "---",   "P": ".--.",
+    "Q": "--.-",  "R": ".-.",   "S": "...",   "T": "-",
+    "U": "..-",   "V": "...-",  "W": ".--",   "X": "-..-",
+    "Y": "-.--",  "Z": "--..",
+    "0": "-----", "1": ".----", "2": "..---", "3": "...--",
+    "4": "....-", "5": ".....", "6": "-....", "7": "--...",
+    "8": "---..", "9": "----."
+]
+
+// Text zum Übersetzen (wir nehmen deinen entschlüsselten Text)
+let morseInput = decryptedTransfer.uppercased()
+
+// Variable für die Ausgabe
+var morseOutput = ""
+
+// jeden Buchstaben prüfen und übersetzen
+for character in morseInput {
+    if let code = morse[character] {
+        morseOutput += code + " "   // Morse + Leerzeichen
+    } else if character == " " {
+        morseOutput += "/ "         // Slash trennt Wörter
+    }
+}
+
+// Ausgabe
+print("📡 MORSECODE:")
+print(morseOutput)
+print()
