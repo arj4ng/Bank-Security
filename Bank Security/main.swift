@@ -20,9 +20,9 @@ import Foundation
 // MARK: ║              main.swift              ║
 // MARK: ╚══════════════════════════════════════╝
 
-// MARK: ╔═════════════════════════════════════════════════════════════════════════════════════════════╗
-// MARK: ║ 3.1 Als Kunde möchte ich meinen Kontostand sehen und Änderungen daran nachvollziehen können ║
-// MARK: ╚═════════════════════════════════════════════════════════════════════════════════════════════╝
+// MARK: ╔═[ 3.1 ]═════════════════════════════════════════════════════════════════════════════════╗
+// MARK: ║ Als Kunde möchte ich meinen Kontostand sehen und Änderungen daran nachvollziehen können ║
+// MARK: ╚═════════════════════════════════════════════════════════════════════════════════════════╝
 print("\n═══════════════[ 3.1 KONTOVERWALTUNG ]═══════════════\n")
 
 print("Aktueller Kontostand: \(accountBalance) €") // Start Kontostand anzeigen
@@ -42,9 +42,9 @@ print("Nicht auszahlbarer Restbetrag: \(remainder) €") // Restbetrag ausgeben
 print()
 
 
-// MARK: ╔═════════════════════════════════════════════════════════════════════════════════╗
-// MARK: ║ 3.2 Als Bank möchte ich Beträge in unterschiedliche Datentypen umwandeln können ║
-// MARK: ╚═════════════════════════════════════════════════════════════════════════════════╝
+// MARK: ╔═[ 3.2 ]═════════════════════════════════════════════════════════════════════╗
+// MARK: ║ Als Bank möchte ich Beträge in unterschiedliche Datentypen umwandeln können ║
+// MARK: ╚═════════════════════════════════════════════════════════════════════════════╝
 
 let amountInt: Int = 500 // Grundbetrag als Int
 
@@ -56,9 +56,9 @@ let accountNumberString: String = String(accountNumber) // Kontonummer als Strin
 print()
 
 
-// MARK: ╔════════════════════════════════════════════════════════════════╗
-// MARK: ║ 3.3 Als Bank möchte ich die Daten des Kunden gruppieren können ║
-// MARK: ╚════════════════════════════════════════════════════════════════╝
+// MARK: ╔═[ 3.3 ]════════════════════════════════════════════════════╗
+// MARK: ║ Als Bank möchte ich die Daten des Kunden gruppieren können ║
+// MARK: ╚════════════════════════════════════════════════════════════╝
 print("\n═══════════════[ 3.3 DATEN GRUPPIEREN ]═══════════════\n")
 
 var customerAccount = (accountNumber, accountBalance, userName) // (KontoNr, Kontostand, Name)
@@ -78,9 +78,9 @@ print(customerAccount.2) // Kontoinhaber
 print()
 
 
-// MARK: ╔═════════════════════════════════════════════════════════════════════════════════════╗
-// MARK: ║ 3.4 Als Bank möchte ich den Kontostand des Kunden ändern können (Gebühren & Zinsen) ║
-// MARK: ╚═════════════════════════════════════════════════════════════════════════════════════╝
+// MARK: ╔═[ 3.4 ]═════════════════════════════════════════════════════════════════════════╗
+// MARK: ║ Als Bank möchte ich den Kontostand des Kunden ändern können (Gebühren & Zinsen) ║
+// MARK: ╚═════════════════════════════════════════════════════════════════════════════════╝
 print("\n═══════════════[ 3.4 GEBÜHREN & ZINSEN ]═══════════════\n")
 
 accountBalance -= 5 // 5€ Kontoführungsgebühr abziehen
@@ -95,9 +95,9 @@ print("Kontostand nach Zinsen: \(accountBalance) €") // Output
 print()
 
 
-// MARK: ╔══════════════════════════════════════════════════════════════════════════════════════════╗
-// MARK: ║ 3.5 Als Kunde möchte ich sehen können, wie viel Prozent des Kreditrahmens genutzt wurden ║
-// MARK: ╚══════════════════════════════════════════════════════════════════════════════════════════╝
+// MARK: ╔═[ 3.5 ]══════════════════════════════════════════════════════════════════════════════╗
+// MARK: ║ Als Kunde möchte ich sehen können, wie viel Prozent des Kreditrahmens genutzt wurden ║
+// MARK: ╚══════════════════════════════════════════════════════════════════════════════════════╝
 print("\n═══════════════[ 3.5 KREDITRAHMEN ]═══════════════\n")
 
 let creditLimit: Int = 1000 // Kreditlimit
@@ -109,9 +109,9 @@ print("Kreditrahmen genutzt: \(String(format: "%.2f", usagePercentage)) %")
 
 
 
-// MARK: ╔════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
-// MARK: ║ 3.6 Als Kunde möchte ich sehen können, wie viel Geld ich langfristig, mittelfristig und kurzfristig anlegen möchte ║
-// MARK: ╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
+// MARK: ╔═[ 3.6 ]════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+// MARK: ║ Als Kunde möchte ich sehen können, wie viel Geld ich langfristig, mittelfristig und kurzfristig anlegen möchte ║
+// MARK: ╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
 print("\n═══════════════[ 3.6 GELD AUFTEILEN ]═══════════════\n")
 
 // Prozent für die drei Konten
@@ -131,9 +131,9 @@ print("Kurzfristige Ausgaben: \(String(format: "%.2f", shortTermAmount)) €")
 
 
 
-// MARK: ╔═══════════════════════════════════════════╗
-// MARK: ║ 4.2 Ausgabe der verschlüsselten Nachricht ║
-// MARK: ╚═══════════════════════════════════════════╝
+// MARK: ╔═[ 4.2 ]═══════════════════════════════╗
+// MARK: ║ Ausgabe der verschlüsselten Nachricht ║
+// MARK: ╚═══════════════════════════════════════╝
 print("\n═══════════════[ 4.2 VERSCHLÜSSELUNG ]═══════════════\n")
 
 print("🔐 VERSCHLÜSSELTE ÜBERWEISUNG:")
@@ -142,9 +142,9 @@ print()
 
 
 
-// MARK: ╔════════════════════════════════════════════════════════════╗
-// MARK: ║ 4.3 Als Bank möchte ich die Nachricht entschlüsseln können ║
-// MARK: ╚════════════════════════════════════════════════════════════╝
+// MARK: ╔═[ 4.3 ]════════════════════════════════════════════════╗
+// MARK: ║ Als Bank möchte ich die Nachricht entschlüsseln können ║
+// MARK: ╚════════════════════════════════════════════════════════╝
 print("\n═══════════════[ 4.3 ENT-SCHLÜSSELUNG ]═══════════════\n")
 
 // verschlüsselte Nachricht (aus 4.2 übernommen)
@@ -168,9 +168,9 @@ print(decryptedTransfer)
 print()
 
 
-// MARK: ╔═══════════════════════════════════════════════════════════════╗
-// MARK: ║ 4.4 Als Bank möchte ich prüfen, ob die Überweisung gültig ist ║
-// MARK: ╚═══════════════════════════════════════════════════════════════╝
+// MARK: ╔═[ 4.4 ]═══════════════════════════════════════════════════╗
+// MARK: ║ Als Bank möchte ich prüfen, ob die Überweisung gültig ist ║
+// MARK: ╚═══════════════════════════════════════════════════════════╝
 print("\n═══════════════[ 4.4 VALIDIERUNG DER ÜBERWEISUNG ]═══════════════\n")
 
 // 1. prüfen, ob der entschlüsselte Text leer ist
@@ -197,9 +197,9 @@ print("➤ Enthält 'Betrag'?: \(containsAmount ? "JA ✅" : "NEIN ❌")")
 print()
 
 
-// MARK: ╔═════════════════════════════════════════════════════════════════╗
-// MARK: ║ 4.5 Als Bank möchte ich nur einen Teil der Transaktion ausgeben ║
-// MARK: ╚═════════════════════════════════════════════════════════════════╝
+// MARK: ╔═[ 4.5 ]═════════════════════════════════════════════════════╗
+// MARK: ║ Als Bank möchte ich nur einen Teil der Transaktion ausgeben ║
+// MARK: ╚═════════════════════════════════════════════════════════════╝
 print("\n═══════════════[ 4.5 STRING-TEILANSICHT ]═══════════════\n")
 
 // ersten 10 Zeichen aus dem entschlüsselten Text
@@ -214,9 +214,9 @@ print("> Letzte 10 Zeichen: \(lastTen)")
 print()
 
 
-// MARK: ╔══════════════════════════════════════════════════════╗
-// MARK: ║ 4.6 Ich möchte Nachrichten als Morsecode verschicken ║
-// MARK: ╚══════════════════════════════════════════════════════╝
+// MARK: ╔═[ 4.6 ]══════════════════════════════════════════╗
+// MARK: ║ Ich möchte Nachrichten als Morsecode verschicken ║
+// MARK: ╚══════════════════════════════════════════════════╝
 print("\n═══════════════[ 4.6 MORSECODE ]═══════════════\n")
 
 // Morsecode-Tabelle
