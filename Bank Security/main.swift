@@ -4,6 +4,14 @@
 //
 //  Created by Arjang Khademi on 26.11.25.
 //
+/*
+  █████╗ ██████╗      ██╗ ██╗  ██╗ ███╗   ██╗  ██████╗
+ ██╔══██╗██╔══██╗     ██║ ██║  ██║ ████╗  ██║ ██╔════╝
+ ███████║██████╔╝     ██║ ███████║ ██╔██╗ ██║ ██║  ███╗
+ ██╔══██║██╔══██╗██   ██║ ╚════██║ ██║╚██╗██║ ██║   ██║
+ ██║  ██║██║  ██║╚█████╔╝      ██║ ██║ ╚████║ ╚██████╔╝
+ ╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝       ╚═╝ ╚═╝  ╚═══╝  ╚═════╝
+*/
 
 
 
@@ -27,8 +35,7 @@ let withdrawal = 55 // Kunde will 55€ abheben
 let remainder = withdrawal % 10 // Rest, weil nur 10€ Scheine gehen
 print("Nicht auszahlbarer Restbetrag: \(remainder) €") // Restbetrag ausgeben
 print()
-print()
-print()
+
 
 // 3.2 MARK: Als Bank möchte ich Beträge in unterschiedliche Datentypen umwandeln können
 
@@ -40,8 +47,7 @@ let balanceInCents: Int = Int(accountBalance * 100) // Euro -> Cent
 
 let accountNumberString: String = String(accountNumber) // Kontonummer als String
 print()
-print()
-print()
+
 
 // 3.3 MARK: Als Bank möchte ich die Daten des Kunden gruppieren können
 
@@ -60,8 +66,7 @@ print(customerAccount.0) // Kontonummer
 print(customerAccount.1) // neuer Kontostand
 print(customerAccount.2) // Kontoinhaber
 print()
-print()
-print()
+
 
 // 3.4 MARK: Als Bank möchte ich den Kontostand des Kunden ändern können (Gebühren & Zinsen)
 
@@ -75,8 +80,7 @@ let interestAmount = accountBalance * interestRate // Zinsen berechnen
 accountBalance += interestAmount // Zinsen aufs Konto addieren
 print("Kontostand nach Zinsen: \(accountBalance) €") // Output
 print()
-print()
-print()
+
 
 // 3.5 MARK: Als Kunde möchte ich sehen können, wie viel Prozent des Kreditrahmens genutzt wurden
 
