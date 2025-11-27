@@ -17,22 +17,17 @@
 import Foundation
 
 
-//
-//  Account1.swift
-//  Bank Security
-//
-//  Created by Arjang Khademi on 25.11.25.
-//
-
-import Foundation
-
-
-// Bank Security – erstes Projekt
+// MARK: ╒═══════════[ Bank Security ]═══════════╕
+// MARK: │              Account 01               │
+// MARK: ╘═══════════════════════════════════════╛
 
 // Ich speichere hier meine Nutzerdaten
 // Dinge die sich nicht ändern → let
 
-// --- Nutzer Daten ---
+
+// MARK: ╔══════════════════════╗
+// MARK: ║ --- Nutzer Daten --- ║
+// MARK: ╚══════════════════════╝
 // Data (never change → let)
 let userName: String = "Beate Beispiel" // Name
 let userAge: Int = 39 // Alter
@@ -45,7 +40,9 @@ let phoneNumber: String = "+49123456789" // Tel
 
 
 
-// --- Konto Daten ---
+// MARK: ╔═════════════════════╗
+// MARK: ║ --- Konto Daten --- ║
+// MARK: ╚═════════════════════╝
 // Bleibt gleich → let
 let bankName: String = "Beispielbank Deutschland" // Bank
 let bankCity: String = "Berlin" // Filiale
@@ -58,7 +55,9 @@ var accountBalance: Double = 1530.40 // Guthaben
 
 
 
-// --- Meta Infos ---
+// MARK: ╔════════════════════╗
+// MARK: ║ --- Meta Infos --- ║
+// MARK: ╚════════════════════╝
 // Zusatzinfos für die Bank
 // Int = 64bit (19 numbers) / ID of User = 20 numbers / UUID better option
 let userId: UUID = UUID() // User-ID

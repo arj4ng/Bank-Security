@@ -14,12 +14,15 @@
  ╚═╝  ╚═╝╚═╝  ╚═╝ ╚════╝       ╚═╝ ╚═╝  ╚═══╝  ╚═════╝
 */
 
-
-
 import Foundation
 
+// MARK: ╒═══════════[ Bank Security ]═══════════╕
+// MARK: │              main.swift               │
+// MARK: ╘═══════════════════════════════════════╛
 
-// 3.1 MARK: Als Kunde möchte ich meinen Kontostand sehen und Änderungen daran nachvollziehen können
+// MARK: ╔═════════════════════════════════════════════════════════════════════════════════════════════╗
+// MARK: ║ 3.1 Als Kunde möchte ich meinen Kontostand sehen und Änderungen daran nachvollziehen können ║
+// MARK: ╚═════════════════════════════════════════════════════════════════════════════════════════════╝
 
 print("Aktueller Kontostand: \(accountBalance) €") // Start Kontostand anzeigen
 
@@ -38,7 +41,9 @@ print("Nicht auszahlbarer Restbetrag: \(remainder) €") // Restbetrag ausgeben
 print()
 
 
-// 3.2 MARK: Als Bank möchte ich Beträge in unterschiedliche Datentypen umwandeln können
+// MARK: ╔═════════════════════════════════════════════════════════════════════════════════╗
+// MARK: ║ 3.2 Als Bank möchte ich Beträge in unterschiedliche Datentypen umwandeln können ║
+// MARK: ╚═════════════════════════════════════════════════════════════════════════════════╝
 
 let amountInt: Int = 500 // Grundbetrag als Int
 
@@ -50,7 +55,9 @@ let accountNumberString: String = String(accountNumber) // Kontonummer als Strin
 print()
 
 
-// 3.3 MARK: Als Bank möchte ich die Daten des Kunden gruppieren können
+// MARK: ╔════════════════════════════════════════════════════════════════╗
+// MARK: ║ 3.3 Als Bank möchte ich die Daten des Kunden gruppieren können ║
+// MARK: ╚════════════════════════════════════════════════════════════════╝
 
 var customerAccount = (accountNumber, accountBalance, userName) // (KontoNr, Kontostand, Name)
 
@@ -69,7 +76,9 @@ print(customerAccount.2) // Kontoinhaber
 print()
 
 
-// 3.4 MARK: Als Bank möchte ich den Kontostand des Kunden ändern können (Gebühren & Zinsen)
+// MARK: ╔═════════════════════════════════════════════════════════════════════════════════════╗
+// MARK: ║ 3.4 Als Bank möchte ich den Kontostand des Kunden ändern können (Gebühren & Zinsen) ║
+// MARK: ╚═════════════════════════════════════════════════════════════════════════════════════╝
 
 accountBalance -= 5 // 5€ Kontoführungsgebühr abziehen
 print("Kontostand nach Gebühr: \(accountBalance) €") // Output
@@ -83,7 +92,9 @@ print("Kontostand nach Zinsen: \(accountBalance) €") // Output
 print()
 
 
-// 3.5 MARK: Als Kunde möchte ich sehen können, wie viel Prozent des Kreditrahmens genutzt wurden
+// MARK: ╔══════════════════════════════════════════════════════════════════════════════════════════╗
+// MARK: ║ 3.5 Als Kunde möchte ich sehen können, wie viel Prozent des Kreditrahmens genutzt wurden ║
+// MARK: ╚══════════════════════════════════════════════════════════════════════════════════════════╝
 
 let creditLimit: Int = 1000 // Kreditlimit
 let usedAmount: Double = 123.45 // aktuell belasteter Betrag
@@ -94,7 +105,9 @@ print("Kreditrahmen genutzt: \(String(format: "%.2f", usagePercentage)) %")
 
 
 
-// 3.6 MARK: Als Kunde möchte ich sehen können, wie viel Geld ich langfristig, mittelfristig und kurzfristig anlegen möchte
+// MARK: ╔════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
+// MARK: ║ 3.6 Als Kunde möchte ich sehen können, wie viel Geld ich langfristig, mittelfristig und kurzfristig anlegen möchte ║
+// MARK: ╚════════════════════════════════════════════════════════════════════════════════════════════════════════════════════╝
 
 // Prozent für die drei Konten
 let longTermRate = 0.50    // 50% für langfristiges Sparen
