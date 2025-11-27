@@ -147,11 +147,10 @@ print()
 // MARK: ╚════════════════════════════════════════════════════════════╝
 print("\n═══════════════[ 4.3 ENT-SCHLÜSSELUNG ]═══════════════\n")
 
-// verschlüsselte Nachricht aus der Konsole kopiert 
+// verschlüsselte Nachricht (aus 4.2 übernommen)
 let encryptedCopy = encryptedTransfer
 
-// Rückwärts ersetzen – Emoji wieder zu Buchstaben machen
-// Hinweis: Reihenfolge ist wichtig, sonst überschneidet sich etwas
+// Emoji wieder zu Buchstaben zurückübersetzen
 let decryptedTransfer = encryptedCopy
     .replacing("🕵️", with: "a")
     .replacing("👻", with: "e")
