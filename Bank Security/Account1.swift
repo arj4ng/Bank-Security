@@ -17,9 +17,9 @@
 import Foundation
 
 
-// MARK: ╒═══════════[ Bank Security ]═══════════╕
-// MARK: │              Account 01               │
-// MARK: ╘═══════════════════════════════════════╛
+// MARK: ╔═══════════[ Bank Security ]═══════════╗
+// MARK: ║              Account 01               ║
+// MARK: ╚═══════════════════════════════════════╝
 
 // Ich speichere hier meine Nutzerdaten
 // Dinge die sich nicht ändern → let

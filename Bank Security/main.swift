@@ -16,9 +16,9 @@
 
 import Foundation
 
-// MARK: ╒═══════════[ Bank Security ]═══════════╕
-// MARK: │              main.swift               │
-// MARK: ╘═══════════════════════════════════════╛
+// MARK: ╔═══════════[ Bank Security ]═══════════╗
+// MARK: ║              main.swift               ║
+// MARK: ╚═══════════════════════════════════════╝
 
 // MARK: ╔═════════════════════════════════════════════════════════════════════════════════════════════╗
 // MARK: ║ 3.1 Als Kunde möchte ich meinen Kontostand sehen und Änderungen daran nachvollziehen können ║
