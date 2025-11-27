@@ -20,7 +20,7 @@ import Foundation
 // MARK: ╔═══════════[ Bank Security ]═══════════╗
 // MARK: ║              Account 01               ║
 // MARK: ╚═══════════════════════════════════════╝
-// Ich speichere hier meine Nutzerdaten
+// NOTE: Ich speichere hier meine Nutzerdaten
 
 
 // MARK: ╔══════════════════════╗
