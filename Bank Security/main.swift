@@ -140,7 +140,7 @@ print()
 // MARK: ║ 4.3 Als Bank möchte ich die Nachricht entschlüsseln können ║
 // MARK: ╚════════════════════════════════════════════════════════════╝
 
-// verschlüsselte Nachricht aus der Konsole kopiert (hier direkt aus encryptedTransfer)
+// verschlüsselte Nachricht aus der Konsole kopiert 
 let encryptedCopy = encryptedTransfer
 
 // Rückwärts ersetzen – Emoji wieder zu Buchstaben machen
@@ -210,7 +210,7 @@ print()
 // MARK: ║ 4.6 Ich möchte Nachrichten als Morsecode verschicken ║
 // MARK: ╚══════════════════════════════════════════════════════╝
 
-// Morsecode-Tabelle (internationaler Standard)
+// Morsecode-Tabelle
 let morse: [Character: String] = [
     "A": ".-",    "B": "-...",  "C": "-.-.",  "D": "-..",
     "E": ".",     "F": "..-.",  "G": "--.",   "H": "....",
@@ -224,7 +224,7 @@ let morse: [Character: String] = [
     "8": "---..", "9": "----."
 ]
 
-// Text zum Übersetzen (wir nehmen deinen entschlüsselten Text)
+// Text zum Übersetzen
 let morseInput = decryptedTransfer.uppercased()
 
 // Variable für die Ausgabe
